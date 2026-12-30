@@ -1,28 +1,16 @@
-# Morya AI — Secure Live Search Backend
+# Morya Agency Customer Store
 
-This repository has been reset to a clean Morya AI starter project.
+A first-stage static customer catalogue/PWA demo.
 
-## Features
-- Node.js + Express backend
-- OpenAI Responses API
-- Built-in `web_search` tool, used automatically when current/changing information is needed
-- API key stays on the server in `.env`
-- Helmet security headers, CORS allowlist and rate limiting
-- Marathi, Hindi and English responses
-- Source links returned with web-grounded answers
+## Included
+- First-visit Marathi/Hindi/English selection; remembered in browser
+- Settings lets customer change language later
+- Time-based greetings
+- Search, categories, demo products, cart counter, WhatsApp contact
+- Basic rule-based shopping helper (not cloud AI and not live internet search)
 
-## Run locally
-1. Install Node.js 20 or later.
-2. Run `npm install`.
-3. Copy `.env.example` to `.env`.
-4. Add your OpenAI API key to `.env`.
-5. Set `ALLOWED_ORIGIN` to your real website origin.
-6. Run `npm start`.
-7. Open `http://localhost:3000`.
+## Publish
+Enable GitHub Pages for the main branch, root folder. Open the published URL on Android Chrome and use Add to Home screen.
 
 ## Important
-- This code is committed to GitHub but is not deployed to a public server.
-- A separate OpenAI API account and billing are required; ChatGPT subscription does not include API usage.
-- Never commit `.env` or put API keys in browser code.
-- Before production, configure HTTPS, hosting secrets, correct CORS origin, monitoring, privacy/retention policy and stronger abuse protection.
-- Live inventory, customer accounts, order tracking, payments and repair status are not connected yet.
+Product list, prices and cart are demo-only. Confirm stock/prices and connect a secure database/admin backend before taking real orders or payments. No OpenAI API or paid AI service is used.
